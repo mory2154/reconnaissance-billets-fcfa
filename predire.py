@@ -12,7 +12,7 @@ if len(sys.argv) != 2:
     sys.exit(1)
 
 # 2. Charger le modèle choisi et l'ordre des classes
-modele = keras.models.load_model("modele_mobilenet.keras")
+modele = keras.models.load_model("modele_efficientnet.keras")
 classes = open("classes.txt").read().split("\n")
 
 # 3. Préparer la photo exactement comme les photos d'entraînement

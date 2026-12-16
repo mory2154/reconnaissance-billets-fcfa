@@ -1,0 +1,4 @@
+configuration;moyenne;ecart_type
+mobilenet - 30 couches, lr 1e-05;0.538;0.055
+mobilenet - 50 couches, lr 0.0001;0.773;0.058
+efficientnet - 50 couches, lr 0.0001;0.849;0.033
