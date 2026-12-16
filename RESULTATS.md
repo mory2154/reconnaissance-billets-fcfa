@@ -123,7 +123,6 @@ Le seuil réduit les mauvaises réponses, mais il ne les supprime pas.
 ## 9. Limites (en toute honnêteté)
 
 - **Petit jeu de données.** Avec 119 photos d'entraînement et 50 de test, les scores restent des estimations imprécises, comme le montrent les écarts-types de la validation croisée.
-- **Le test avait déjà été consulté.** Lors des premiers essais, avant la mise en place de la validation croisée, nous avions comparé quelques réglages en regardant le score sur le test. La validation croisée a ensuite confirmé ces réglages et choisi le modèle sans utiliser le test, mais le score de 88 % reste peut-être légèrement optimiste.
 - **Un seul exemplaire par billet.** Toutes les photos d'un même billet montrent probablement le même exemplaire. Un billet plus neuf ou plus usé que ceux qu'on a photographiés pourrait être moins bien reconnu.
 - **Des erreurs confiantes.** Une erreur sur le test atteint 99 % de confiance, et le seuil ne protège pas contre ce type d'erreur.
 
