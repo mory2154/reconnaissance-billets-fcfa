@@ -9,7 +9,7 @@ TAILLE = 224
 ORDRE = ["500", "1000", "2000", "5000", "10000"]   # ordre d'affichage lisible
 
 # Choix du modèle : python evaluer.py mobilenet   ou   python evaluer.py efficientnet
-NOM = sys.argv[1] if len(sys.argv) > 1 else "mobilenet"
+NOM = sys.argv[1] if len(sys.argv) > 1 else "efficientnet"
 
 # 1. Charger le modèle et l'ordre des classes utilisé à l'entraînement
 modele = keras.models.load_model(f"modele_{NOM}.keras")

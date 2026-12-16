@@ -5,7 +5,7 @@ from tensorflow import keras
 from tensorflow.keras import layers
 
 # Choix du modèle : python entrainer.py mobilenet   ou   python entrainer.py efficientnet
-NOM = sys.argv[1] if len(sys.argv) > 1 else "mobilenet"
+NOM = sys.argv[1] if len(sys.argv) > 1 else "efficientnet"
 
 TAILLE = 224          # taille d'entrée des deux modèles
 LOT = 16              # nombre d'images par lot (batch)
